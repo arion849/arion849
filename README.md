@@ -27,9 +27,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/arion849/jobhunt">📋 jobhunt</a></h4>
-      A job application pipeline: tracker, cover-letter builder and a Playwright form filler for ATS career sites.
-      <br><br><code>Node.js</code> <code>Playwright</code> <code>Claude Code</code>
+      <h4><a href="https://github.com/arion849/agent-harness">🛠️ agent-harness</a></h4>
+      A coding-agent harness built from scratch: tool loop, permission gate, and a fallback that switches models before a free-tier rate limit hits.
+      <br><br><code>Python</code> <code>OpenAI API</code> <code>Gemini</code> <code>Evals</code>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/arion849/directors-cut">🎬 directors-cut</a></h4>
@@ -45,6 +45,7 @@
 
 | Project | What it is |
 | --- | --- |
+| [jobhunt](https://github.com/arion849/jobhunt) | Job application pipeline: tracker, cover-letter builder, Playwright ATS form filler (Node.js) |
 | [web-app-analysis-platform](https://github.com/arion849/web-app-analysis-platform) | Agent orchestration server: registration, heartbeats, task assignment (FastAPI) |
 | [lung-cancer-cnn](https://github.com/arion849/lung-cancer-cnn) | CNN classifying lung histopathology images into three classes (TensorFlow) |
 | [minesweeper](https://github.com/arion849/minesweeper) | Minesweeper with safe first click, flood fill and best times (Java, libGDX) |
